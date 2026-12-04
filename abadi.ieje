@@ -1,7 +1,1 @@
-format: "planetbintang-kata-ieje/1"
-kata: "abadi"
-huruf_pertama: "a"
-huruf_kedua: "b"
-bahasa: "Indonesia"
-sumber_rujukan: "KBBI Daring — verifikasi diperlukan"
-status_definisi: "menunggu-impor-data-kbbi-resmi"
+{"kata":"abadi","bahasa":"id","sumber":"KBBI v6.1.0 wordlist","jenis":"entri-kosakata"}
